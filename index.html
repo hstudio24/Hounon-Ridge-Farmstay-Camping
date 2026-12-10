@@ -1,7 +1,7 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="robots" content="noindex, nofollow">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#192030">
@@ -249,6 +249,7 @@ footer a{color:#e5b37a;text-decoration:none}
 </head>
 
 <body>
+<div id="demo-banner" style="position:sticky;top:0;z-index:9999;background:#fff3cd;color:#664d03;padding:10px 16px;text-align:center;font:600 14px/1.4 system-ui,sans-serif;border-bottom:1px solid #ffda6a;">DEMO ONLY: design preview, not the official website. No payments are accepted here.</div>
 
 <div class="sample-banner" data-i18n="sample">Sample design · Unofficial demo</div>
 
@@ -503,7 +504,7 @@ footer a{color:#e5b37a;text-decoration:none}
   <small data-i18n="depositNote">RM 100 refundable security deposit payable separately on arrival.</small>
   <button class="btn btn-primary full" id="continueBtn" style="margin-top:12px" data-i18n="continue">Continue to Payment →</button>
   <button class="btn btn-outline full hidden" id="backBtn" style="margin-top:10px" data-i18n="back">← Back to Stay Details</button>
-  <button class="btn btn-gold full hidden" id="generateBtn" style="margin-top:10px" disabled data-i18n="generate">Generate Official Booking Voucher</button>
+  <button class="btn btn-gold full hidden" id="generateBtn" style="margin-top:10px" disabled data-i18n="generate">Generate Demo Booking Voucher</button>
   <a class="btn btn-primary full hidden" id="chatBtn" style="margin-top:10px" target="_blank" rel="noopener" data-i18n="chatAvailability">Check availability on WhatsApp</a>
  </div>
 </aside>
@@ -554,7 +555,7 @@ const WHATSAPP_NUMBER = '60138506463';
 const DEPOSIT = 100;
 const BOOKING_MODE = 'INSTANT_100'; // or 'HOLD_2HR'
 const ACCOUNT_NAME = 'Hounon Ridge Farmstay';
-const ACCOUNT_NUMBER = '0000 0000 0000'; // PLACEHOLDER — replace before production
+const ACCOUNT_NUMBER = '[Demo account number]'; // PLACEHOLDER — replace before production
 const HALAL_CLAIM = true;
 const MAPS_QUERY = 'Kampung Himbaan, Bundu Tuhan, 89308 Ranau, Sabah';
 
@@ -618,7 +619,7 @@ en:{
  uploadDesc:'Choose a JPG, PNG or WebP image.',remove:'Remove image',
  whatsappImageNote:"WhatsApp can't attach images automatically. After tapping Send, please attach your payment slip screenshot in the chat.",
  onlineTotal:'Online payment',depositNote:'RM 100 refundable security deposit payable separately on arrival.',
- continue:'Continue to Payment →',back:'← Back to Stay Details',generate:'Generate Official Booking Voucher',
+ continue:'Continue to Payment →',back:'← Back to Stay Details',generate:'Generate Demo Booking Voucher',
  chatAvailability:'Check availability on WhatsApp',
  voucherLabel:'YOUR BOOKING SUMMARY',voucherTitle:'Stay Voucher',
  voucherSample:'SAMPLE BOOKING VOUCHER · UNOFFICIAL DEMO',
